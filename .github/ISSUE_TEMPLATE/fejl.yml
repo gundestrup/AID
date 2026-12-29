@@ -1,0 +1,40 @@
+name: Meld en fejl / Report an error
+description: Noget i AID er forkert, mangler eller virker ikke / Something in AID is wrong, missing or not working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Skriv aldrig patientoplysninger. Alle kan læse sagen.**
+        **Never write patient information. Everyone can read this issue.**
+  - type: textarea
+    id: search
+    attributes:
+      label: Hvad søgte du på, eller hvilken side var du på? / What did you search for, or which page were you on?
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: Hvad viste AID? / What did AID show?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Hvad havde du forventet? / What did you expect?
+      description: Er indholdet forkert, så skriv gerne den officielle kilde. / If the content is wrong, please add the official source.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Står øverst til højre i AID. / Shown at the top right in AID.
+  - type: checkboxes
+    id: no-patient-data
+    attributes:
+      label: Patientoplysninger / Patient information
+      options:
+        - label: Der er ingen patientoplysninger i teksten eller i billeder. / There is no patient information in the text or in images.
+          required: true

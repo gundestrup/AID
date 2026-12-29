@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>AID</title>
+  <rect width="256" height="256" rx="36" fill="#ffffff"/>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path d="M81 57 L175 57 C188.255 57 199 67.745 199 81 L199 175 C199 188.255 188.255 199 175 199 L81 199 C67.745 199 57 188.255 57 175 L57 81 C57 67.745 67.745 57 81 57 Z" fill="none" stroke="#142b45" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M91 57 L91 32 L66 32 M128 57 L128 24 M165 57 L165 32 L190 32 M91 199 L91 224 L66 224 M128 199 L128 232 M165 199 L165 224 L190 224 M57 91 L32 91 L32 66 M57 128 L24 128 M57 165 L32 165 L32 190 M199 91 L224 91 L224 66 M199 128 L232 128 M199 165 L224 165 L224 190" fill="none" stroke="#142b45" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <circle cx="66" cy="32" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+      <circle cx="128" cy="24" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+      <circle cx="190" cy="32" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+      <circle cx="66" cy="224" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+      <circle cx="128" cy="232" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+      <circle cx="190" cy="224" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+      <circle cx="32" cy="66" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+      <circle cx="24" cy="128" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+      <circle cx="32" cy="190" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+      <circle cx="224" cy="66" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+      <circle cx="232" cy="128" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+      <circle cx="224" cy="190" r="9" fill="#ffffff" stroke="#142b45" stroke-width="6"/>
+    </g>
+    <text transform="matrix(1 0 0 1 66 104.979)" x="0" y="0" xml:space="preserve" font-family="Orbitron, sans-serif" font-size="53" font-weight="bold" fill="#142b45" letter-spacing="-3"><tspan x="0" y="0">R</tspan></text>
+    <text transform="matrix(1 0 0 1 94.357 130.722)" x="0" y="0" xml:space="preserve" font-family="Orbitron, sans-serif" font-size="53" font-weight="bold" fill="#142b45" letter-spacing="-3"><tspan x="0" y="0">x</tspan></text>
+    <g>
+      <path d="M88.878 155.099 L145.903 126.043 C155.252 121.279 166.694 124.997 171.458 134.346 L171.458 134.346 C176.221 143.696 172.504 155.138 163.154 159.901 L106.13 188.957 C96.78 193.721 85.339 190.003 80.575 180.654 L80.575 180.654 C75.811 171.304 79.529 159.862 88.878 155.099 Z" fill="#d6f2e7" stroke="#142b45" stroke-width="5"/>
+      <path d="M88.878 155.099 L117.39 140.571 L134.642 174.429 L106.13 188.957 C96.78 193.721 85.339 190.003 80.575 180.654 C75.811 171.304 79.529 159.862 88.878 155.099" fill="#187e80"/>
+      <line x1="118.298" y1="142.353" x2="133.734" y2="172.647" fill="#000000" stroke="#142b45" stroke-width="3"/>
+    </g>
+    <circle cx="182.822" cy="184.5" r="27" fill="#16865b"/>
+    <polyline points="169.822,184.5 179.822,194.5 196.822,174.5" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

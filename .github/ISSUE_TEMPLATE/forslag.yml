@@ -1,0 +1,15 @@
+name: Foreslå en forbedring / Suggest an improvement
+description: En idé til AID / An idea for AID
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Skriv aldrig patientoplysninger. Alle kan læse sagen.**
+        **Never write patient information. Everyone can read this issue.**
+  - type: textarea
+    id: idea
+    attributes:
+      label: Hvad foreslår du, og hvad vil det hjælpe med? / What do you suggest, and what would it help with?
+    validations:
+      required: true
